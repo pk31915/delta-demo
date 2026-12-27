@@ -1,2 +1,2 @@
 # delta-demo
-This is demo for github class
+This is demo for Git & Github class.
